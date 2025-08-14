@@ -1,9 +1,15 @@
 
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+                    /* initialisation de la page web*/
 :root {
     --primary-color: #443434;
     --button-color:#3E3232;
     --background:#ffffff;
     --font-size: 10px;
+    --color_cercle: #FFD93D;
+    --font-family:Poppins;
+    --section5: #DFCECE30;
 }
 * {
     padding: 0;
@@ -16,10 +22,13 @@ body {
     height: 100vh;
     width: 100vw;
     overflow-x: hidden;
+    font-family: var(--font-family);
 }
 html {
     font-size: var(--font-size);
 }
+
+                    /* DEBUT DU TRAITEMENT DU HEADER */
 .header  {
     height: 10rem;
     padding: 3rem;
@@ -40,6 +49,9 @@ html {
     background-color: var(--button-color);
     color: #ffffff;
 }
+                    /*FIN DE TRAITEMENT DU HEADER*/
+
+                    /* DEBUT DU TRAITEMENT DE LA SECTION 1 */
 .section1 {
     height: 50rem;
     padding-top: 30rem;
@@ -75,12 +87,16 @@ html {
 .section1 .img_section1 img {
     height: 80rem;
 }
+                    /*FIN DE TRAITEMENT DE LA SECTION 1*/
+
+                    /* DEBUT DU TRAITEMENT DE LA SECTION 2 */
 .section2 {
     display: flex;
     padding-top: 20rem;
     justify-content: center;
     align-items: center;
     gap: 17rem;
+    padding-bottom: 10rem;
    
 
 }
@@ -97,13 +113,16 @@ html {
     font-size: 2.4rem;
     font-weight: 275;
 }
+                    /*FIN DE TRAITEMENT DE LA SECTION 2*/
+
+                    /* DEBUT DU TRAITEMENT DE LA SECTION 3 */
 .section3 {
     height: 40rem;
-    padding-top: 10rem;
     background-color:var(--primary-color) ;
     color:#fff ;
     display: flex;
     justify-content: space-around;
+    align-items: center;
     gap: 2rem;
 
 }
@@ -115,3 +134,138 @@ html {
      font-size: 2.4rem;
     font-weight: 500;
 }
+                    /*FIN DE TRAITEMENT DE LA SECTION 3*/
+
+                    /* DEBUT DU TRAITEMENT DE LA SECTION 4 */
+.section4 {
+    padding: 5rem;
+    display: flex;
+    flex-direction: column;
+}
+.section4 .haut {
+    height: 50rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.section4 .haut .bas img {
+    padding-left: 10rem;
+}
+.section4 .haut .haut1 {
+    width: 35rem;
+    height: 35rem;
+    background-image: url(/Assets/image/Vector.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 30rem;
+    border: 2px;
+    color: var(--color_cercle);
+}
+.section4 .haut .haut2 {
+    width: 35rem;
+    height: 35rem;
+    background-image: url(/Assets/image/Vector\ \(1\).svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 30rem;
+    border: 2px;
+    color: var(--color_cercle);
+}     
+.section4 .haut img {
+    margin-left: 8rem;
+    width: 15rem;
+    height: 15rem;
+}
+
+.section4 .bas {
+    display: flex;
+    height: 35rem;  
+    justify-content: space-around;
+
+}
+.section4 .bas .bas1 {
+    width: 40rem;
+    height: 35rem;
+    background-image: url(/Assets/image/Vector\ \(2\).svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 40rem;
+    border: 2px;
+    color: var(--color_cercle);
+}
+
+   
+.section4 .bas .bas2 {
+    width: 30rem;
+    height: 35rem;
+    background-image: url(/Assets/image/Vector\ \(3\).svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 30rem;
+    border: 2px;
+    color: var(--color_cercle);
+}
+.section4 .bas img {
+    margin-left: 8rem;
+    width: 15rem;
+    height: 15rem;
+}
+                    /*FIN DE TRAITEMENT DE LA SECTION 4*/
+
+                    /* DEBUT DU TRAITEMENT DE LA SECTION 5 */
+
+.section5 {
+    height: 92rem;
+    background-color: var(--section5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+}
+.section5 .btn1 {
+    background-color: #fff;
+    height: 9rem;
+    width: 70rem;
+    
+}
+.section5 .bouton2 {
+    display: flex;
+    width: 70rem;
+    gap: 1rem;
+    justify-content: space-between;
+    height: 9rem;
+    width: 70rem;
+ 
+   
+} 
+.section5 .bouton2 .btn2 {
+    background-color: #fff;
+    width: 32rem;
+}
+.section5 .btn3 {
+    background-color: var(--button-color);
+    width: 50rem;
+    height: 9rem;
+    font-size: 4rem;
+    color: #fff;
+    
+}
+                    /*FIN DE TRAITEMENT DE LA SECTION 5*/
+
+                    /* DEBUT DU TRAITEMENT DE LA SECTION 6 */
+.section6 {
+    background-color: #fff;
+    height: 40rem;
+}
+                    /*FIN DE TRAITEMENT DE LA SECTION 6*/
+
+                    /* DEBUT DU TRAITEMENT DU FOOTER */
+.footer {
+    height: 60rem;
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+                    /* FIN DU TRAITEMENT DU FOOTER */
